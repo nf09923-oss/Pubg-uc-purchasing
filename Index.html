@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Demo Payment Interface</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e5e7eb;
+    }
+    .watermark {
+        position: fixed;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%, -50%) rotate(-25deg);
+        font-size: 48px;
+        color: rgba(255,255,255,0.08);
+        pointer-events: none;
+        user-select: none;
+    }
+    .container {
+        max-width: 420px;
+        margin: 40px auto;
+        background: #020617;
+        border-radius: 14px;
+        padding: 20px;
+        box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    }
+    h2 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .subtitle {
+        text-align: center;
+        font-size: 13px;
+        color: #9ca3af;
+        margin-bottom: 20px;
+    }
+    .card {
+        background: #020617;
+        border: 1px solid #1e293b;
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+    }
+    .card span {
+        display: block;
+        font-size: 12px;
+        color: #9ca3af;
+    }
+    .card strong {
+        font-size: 18px;
+        color: #22c55e;
+    }
+    button {
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+        border: none;
+        background: #2563eb;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #1d4ed8;
+    }
+    .footer {
+        margin-top: 14px;
+        font-size: 11px;
+        text-align: center;
+        color: #64748b;
+    }
+</style>
+</head>
+<body>
+
+<div class="watermark">Pubg Purchasing</div>
+
+<div class="container">
+    <h2>Payment Interface</h2>
+    <div class="subtitle">Educational Demo • Not a Real System</div>
+
+    <div class="card">
+        <span>Card Balance</span>
+        <strong>$128,430.00</strong>
+    </div>
+
+    <div class="card">
+        <span>Player ID</span>
+        <strong>123456789</strong>
+    </div>
+
+    <div class="card">
+        <span>Date & Time</span>
+        <strong id="time"></strong>
+    </div>
+
+    <button onclick="reveal()">Pay Now</button>
+
+    <div class="footer">
+        This is a demo page showing how fake payment UIs work.
+    </div>
+</div>
+
+<script>
+    document.getElementById("time").innerText = new Date().toLocaleString();
+
+    function reveal() {
+        alert(
+          "🚨 SCAM ALERT 🚨\n\n" +
+          "This page is NOT a real payment system.\n\n" +
+          "• No backend\n" +
+          "• No transaction ID\n" +
+          "• No payment gateway\n\n" +
+          "Pages like this are commonly used in online scams."
+        );
+    }
+</script>
+
+</body>
+</html>
